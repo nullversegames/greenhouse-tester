@@ -1,27 +1,26 @@
 {
  "protocol": 1,
  "ended": false,
- "version": "0.1.1",
- "build": 1,
+ "version": "0.1.2",
+ "build": 2,
  "notes": [
-  "첫 시험판이에요. 덩굴 뽑기부터 가게 운영, 꾸미기, 벽 넓히기, 알바까지 해 볼 수 있어요.",
-  "이동은 WASD, 나머지는 모두 마우스 클릭으로 해요.",
-  "눈썹이 앞머리 위로 올라오거나 손님끼리 겹치던 문제를 고쳤어요.",
-  "그래픽카드가 덜 돌도록 가볍게 만들었어요. 설정에서 더 낮출 수 있어요."
+  "우웅거리며 되풀이되던 바람 소리를 없앴어요. 효과음도 모두 새로 만들었어요.",
+  "음악을 잔잔한 세 곡으로 바꾸고, 곡 사이에 쉬는 시간을 넣었어요.",
+  "굵은 덩굴의 게이지가 풀리지 않고 끝까지 이어져요. 세 칸으로 나뉘어 얼마나 남았는지 보여요."
  ],
  "pck": {
-  "size": 14785784,
-  "sha256": "6d8b2a3481978e180b303e6966ee1f0ec49ae570ec5a36caade9dfa15710d0ec",
+  "size": 17989448,
+  "sha256": "b41ff931bf48e693545c3625deb5744652f32b2faa9d57e6a3f967ef5de834fc",
   "parts": [
    {
-    "name": "greenhouse-1.1.bin",
+    "name": "greenhouse-2.1.bin",
     "size": 9000000,
-    "sha256": "ca387995aee2fb5eb022e8f587cc9fa80d07c5abc4d750cd58a2393a3a2b2ab6"
+    "sha256": "7947ff237bd9d6d8a71ac335c01833e17da860e65def2e886c4d0652bb7ae5ea"
    },
    {
-    "name": "greenhouse-1.2.bin",
-    "size": 5503192,
-    "sha256": "3330b30037c13fbbaca2ff0b2b070c0da6d4ef6df5d491d62a9cf7ef1c82db7d"
+    "name": "greenhouse-2.2.bin",
+    "size": 8100548,
+    "sha256": "1e0a91a9cfc01d99636e7e56a1f13208d93e40d44313a1f99929fc1bc48ca552"
    }
   ]
  }
