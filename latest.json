@@ -1,0 +1,28 @@
+{
+ "protocol": 1,
+ "ended": false,
+ "version": "0.1.1",
+ "build": 1,
+ "notes": [
+  "첫 시험판이에요. 덩굴 뽑기부터 가게 운영, 꾸미기, 벽 넓히기, 알바까지 해 볼 수 있어요.",
+  "이동은 WASD, 나머지는 모두 마우스 클릭으로 해요.",
+  "눈썹이 앞머리 위로 올라오거나 손님끼리 겹치던 문제를 고쳤어요.",
+  "그래픽카드가 덜 돌도록 가볍게 만들었어요. 설정에서 더 낮출 수 있어요."
+ ],
+ "pck": {
+  "size": 14785784,
+  "sha256": "6d8b2a3481978e180b303e6966ee1f0ec49ae570ec5a36caade9dfa15710d0ec",
+  "parts": [
+   {
+    "name": "greenhouse-1.1.bin",
+    "size": 9000000,
+    "sha256": "ca387995aee2fb5eb022e8f587cc9fa80d07c5abc4d750cd58a2393a3a2b2ab6"
+   },
+   {
+    "name": "greenhouse-1.2.bin",
+    "size": 5503192,
+    "sha256": "3330b30037c13fbbaca2ff0b2b070c0da6d4ef6df5d491d62a9cf7ef1c82db7d"
+   }
+  ]
+ }
+}
